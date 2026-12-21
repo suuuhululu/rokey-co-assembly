@@ -1,5 +1,5 @@
 
-# Adaptive Co-Assembly
+# Co-Assembly
 
 https://github.com/user-attachments/assets/26cd168d-b8b1-41d2-8a20-05c863e50b29
 
@@ -186,8 +186,8 @@ A · B · C의 결과를 현재 작업과 대조한 뒤에만 다음 동작으�
 Ubuntu 24.04 / Python 3.12.3이 기준 환경입니다. GUI 실행에는 Qt 시스템 라이브러리와 화면 환경이 필요합니다.
 
 ```bash
-git clone --branch main --single-branch https://github.com/suuuhululu/co-human-robot-LEGO-assembly.git
-cd co-human-robot-LEGO-assembly
+git clone --branch main --single-branch https://github.com/suuuhululu/rokey-co-assembly.git
+cd rokey-co-assembly
 
 python3 -m venv .venv
 source .venv/bin/activate
@@ -209,10 +209,10 @@ C_DESIGN_USE_LLM=0 python3 -m app.mvp_integration \
 
 ## 코드 구조와 문서
 
-`main`은 실행에 필요한 부분만 정리한 묶음이고, 전체 개발 이력과 시험 기록은 최종 통합 브랜치 [`codex/integration-round4`](https://github.com/suuuhululu/co-human-robot-LEGO-assembly/tree/codex/integration-round4)에 있습니다.
+`main`은 실행에 필요한 부분만 정리한 묶음이고, 전체 개발 이력과 시험 기록은 최종 통합 브랜치 [`codex/integration-round4`](https://github.com/suuuhululu/rokey-co-assembly/tree/codex/integration-round4)에 있습니다.
 
 ```text
-co-human-robot-LEGO-assembly/
+rokey-co-assembly/
 ├── app/                        설계 · HMI · 통합 실행
 ├── planning_trial/             조립 계획 · 재평가 · 이동 후보
 ├── perception/                 상태 검사 연결
@@ -227,7 +227,7 @@ co-human-robot-LEGO-assembly/
 
 | 자료 | 위치 |
 |---|---|
-| 진행 상황과 검증 기록 | [docs/STATUS.md](https://github.com/suuuhululu/co-human-robot-LEGO-assembly/blob/codex/integration-round4/docs/STATUS.md) (round4) |
-| 최종 실행 구성과 검증 | [Round3 게시 스냅샷](https://github.com/suuuhululu/co-human-robot-LEGO-assembly/blob/codex/integration-round4/docs/D_ROUND3_PUBLISHED_RUNTIME_20261015.md) (round4) |
-| 웹 아카이브 · DB 실행 안내 | [D_WEB_HISTORY_RUN.md](https://github.com/suuuhululu/co-human-robot-LEGO-assembly/blob/codex/integration-round4/docs/D_WEB_HISTORY_RUN.md) (round4) |
-| 보존 기준 | [통합 보존 기준](https://github.com/suuuhululu/co-human-robot-LEGO-assembly/tree/archive/integration-20261013-ebeeef2) · [이전 main](https://github.com/suuuhululu/co-human-robot-LEGO-assembly/tree/archive/main-20261013-afd75d0) · [파일 보존 명세](https://github.com/suuuhululu/co-human-robot-LEGO-assembly/blob/codex/archive-runtime-20261013/ARCHIVE_MANIFEST.json) |
+| 진행 상황과 검증 기록 | [docs/STATUS.md](https://github.com/suuuhululu/rokey-co-assembly/blob/codex/integration-round4/docs/STATUS.md) (round4) |
+| 최종 실행 구성과 검증 | [Round3 게시 스냅샷](https://github.com/suuuhululu/rokey-co-assembly/blob/codex/integration-round4/docs/D_ROUND3_PUBLISHED_RUNTIME_20261015.md) (round4) |
+| 웹 아카이브 · DB 실행 안내 | [D_WEB_HISTORY_RUN.md](https://github.com/suuuhululu/rokey-co-assembly/blob/codex/integration-round4/docs/D_WEB_HISTORY_RUN.md) (round4) |
+| 보존 기준 | [통합 보존 기준](https://github.com/suuuhululu/rokey-co-assembly/tree/archive/integration-20261013-ebeeef2) · [이전 main](https://github.com/suuuhululu/rokey-co-assembly/tree/archive/main-20261013-afd75d0) · [파일 보존 명세](https://github.com/suuuhululu/rokey-co-assembly/blob/codex/archive-runtime-20261013/ARCHIVE_MANIFEST.json) |
