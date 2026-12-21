@@ -1,5 +1,5 @@
 
-# Adaptive Co-Assembly
+# Co-Assembly
 
 https://github.com/user-attachments/assets/26cd168d-b8b1-41d2-8a20-05c863e50b29
 
